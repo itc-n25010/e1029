@@ -1,0 +1,55 @@
+ARP
+ethernet header
+52 54 00 42 56 b4 --> 82.84.0.66.86.180     distination
+52 54 00 9e 66 06 --> 82.84.0.158.102.6     source
+08 06                     type
+
+ARP message
+00 01                    hw
+08 00                    protocol
+06                          length
+04                          length
+00 01                    request or reply
+52 54 00 9e 66 06  --> 82.84.0.158.102.6
+    source mac adress
+c0 a8 7a 02 --> 192.168.122.2
+    source ip address
+00 00 00 00 00 00 --> 0.0.0.0.0.0
+    distination mac address
+c0 a8 7a 01 --> 192.168.122.1
+    distination ip address
+
+--------------------------------------------------------
+ICMP
+
+ethernet header
+52 54 00 9e 66 06   distination
+52 54 00 42 56 b4   source
+08 00                           type     
+
+IP header
+4                                   ver
+5                                   ihl
+00                                dscp
+00 54                          total length
+d1 9c --> 177.156   identifier
+4                                  flags
+0 00                            fragment offset
+40                               ttl
+01                               protocol
+f3 b7 --> 243.183   checksum
+c0 a8 7a 01 --> 192.168.122.1  source ip address
+c0 a8 7a 02 --> 192.168.122.2   distination ip address
+08                               type
+00                               code
+55 61                         checksum
+1a 06                         id
+00 01                         sequence number
+f3 9b 04 69 00 00 00 00 --> 243.155.04.105.0.0.0.0
+    timestamp
+ 
+ICMP data 
+c5 bf 0c 00 00 00 00 00 10 11 12 13 14 15
+16 17 18 19 1a 1b 1c 1d 1e 1f 20 21 22 23 24 25
+26 27 28 29 2a 2b 2c 2d 2e 2f 30 31 32 33 34 35
+36 37
